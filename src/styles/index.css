@@ -10,7 +10,13 @@ body {
 
 .app {
   min-height: 100vh;
-  background: linear-gradient(135deg, #ffc3f0 0%, #c3e0);
+  background: linear-gradient(135deg, #ffc3f0 0%, #c3e0ff 100%);
+  padding: 20px;
+}
+
+.contenedor {
+  max-width: 600px;
+  margin: 0 auto;
 }
 
 .titulo {
